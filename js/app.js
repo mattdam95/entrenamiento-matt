@@ -178,7 +178,8 @@ const piernasA = e => ({ id:'piernasA', label:'Piernas A', time:'≈50 min', ite
   gx('G26','2×8–15 · 90 s')] });
 const piernasB = () => ({ id:'piernasB', label:'Piernas B', time:'≈50 min', items:[
   gx('G14','3×8–12 por pierna · 90 s'), gx('G16','3×10–15 · 120 s'), gx('G17','3×10–15 · 75 s'), gx('G28','2×10–15 por pierna · 60 s'),
-  gx('G19','3×12–20 por pierna · 60 s'), gx('G27','2×8–15 · 90 s')] });
+  gx('G19','3×12–20 por pierna · 60 s'), gx('G27','2×8–15 · 90 s'),
+  gx('G20','2×20–40 s por lado · 45 s')] });
 /* los descansos de Torso C, Empuje y Tirón no están en §5: salen de la dosis de cada ficha */
 const torsoC = () => ({ id:'torsoC', label:'Torso C', time:'', items:[
   gx('G25','3×12–20 por lado · 60 s'), gx('G6','3×8–12 · 90 s'), gx('G29','3×12–15 · 60 s'),

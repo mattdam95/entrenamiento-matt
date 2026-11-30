@@ -376,9 +376,9 @@ Veintiséis ejercicios en dos grupos: torso (G1–G8, G10–G12, G22–G25 y G29
 
 #### G20 · Core: dead bug y plancha lateral
 
-*Dead bug · side plank* · 🟢 · ETAPA 1–4 · alternativa a G26 y G27
+*Dead bug · side plank* · 🟢 · ETAPA 1–4
 
-- **Trabaja** — Abdominales profundos, oblicuos. Sin agarre y sin carga de muñeca.
+- **Trabaja** — Abdominales profundos, oblicuos. Sin agarre y sin carga de muñeca. La plancha lateral va en Piernas B porque es lo único del plan que trabaja directo los oblicuos; el dead bug queda como alternativa a G26 y G27.
 - **Ejecución** — **Dead bug:** boca arriba, brazos al techo, cadera y rodillas a 90°. Pegá la zona lumbar al piso y estirá un brazo y la pierna contraria sin que la espalda se despegue; volvé y cambiá. **Plancha lateral:** apoyado en el antebrazo (no en la mano), cuerpo en línea, cadera arriba.
 - **Dosis** — Dead bug `2×8–10 por lado · 60 s`. Plancha lateral `2×20–40 s por lado · 45 s`.
 - **Progresión** — Dead bug con banda o kettlebell de 6 kg en los brazos; plancha lateral con la pierna de arriba elevada.
@@ -439,7 +439,7 @@ rehab Fase 3 · 4 días · torso/piernas
 
 - **Para qué:** el bloque principal. Volumen completo, 1–2 en reserva.
 - **Semana:** Lun torso A + antebrazo pesado · Mar piernas A · Mié descanso · Jue torso B + antebrazo pesado · Vie piernas B · Sáb endurance de antebrazo (casa, 15 min) + aeróbico opcional · Dom descanso. Coincide con los días que la app ya usa para la Fase 3.
-- **Volumen semanal aproximado:** espalda 12 series (+2 de face pull), pecho 10, hombro lateral 6, bíceps 4 directas, tríceps 2 directas (más todo lo que trabajan en los press, que es mucho), cuádriceps 11, isquios 8, glúteos 3 directas más lo que trabajan en sentadillas y rumano, gemelos 6, abdominales 4–6.
+- **Volumen semanal aproximado:** espalda 12 series (+2 de face pull), pecho 10, hombro lateral 6, bíceps 4 directas, tríceps 2 directas (más todo lo que trabajan en los press, que es mucho), cuádriceps 11, isquios 8, glúteos 3 directas más lo que trabajan en sentadillas y rumano, gemelos 6, abdominales 4 más 2 de plancha lateral para los oblicuos.
 
 **Pasás a Etapa 3 (5 días) cuando**
 
@@ -527,6 +527,7 @@ viernes (Etapa 1: jueves) · ≈50 min
 - G28 Curl femoral en polea `2×10–15 por pierna · 60 s`
 - G19 Gemelos `3×12–20 por pierna · 60 s`
 - G27 Crunch en polea alta `2×8–15 · 90 s`
+- G20 Plancha lateral `2×20–40 s por lado · 45 s`
 
 ## 7 · Entrada en calor
 
