@@ -146,6 +146,8 @@ a{color:var(--accent)}
 .tm-num{font-size:72px;font-weight:700;letter-spacing:-.04em;font-variant-numeric:tabular-nums;line-height:1}
 .tm-label{font-size:22px;font-weight:700;letter-spacing:-.01em}
 .tm-sub{font-size:14px;color:var(--ink-2);font-variant-numeric:tabular-nums}
+#tmSub span{display:block;white-space:nowrap}
+#tmSub span:first-child{color:var(--ink);font-weight:600}
 .tm-next{font-size:13px;color:var(--ink-3)}
 .tm-pills{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
 .tm-pills span{width:26px;height:6px;border-radius:3px;background:var(--fill)}

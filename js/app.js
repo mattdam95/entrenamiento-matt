@@ -161,7 +161,7 @@ const SS = ' · superserie';
 const torsoA = e => ({ id:'torsoA', label:'Torso A', time:'≈55 min', items:[
   gx('G4','3×8–12 · 120 s'),
   e === 1 ? gx('G1','2×10–12 · 120 s') : gx('G1','3×8–12 · 120 s'),
-  gx('G21','2×12–15 por lado · 60 s'),
+  gx('G29','2×12–15 · 60 s'),
   e === 1 ? gx('G2','2×10–12 por lado · 90 s') : gx('G2','3×10–12 por lado · 90 s'),
   gx('G25','3×12–20 por lado · 60 s'),
   gx('G24','2×10–15 · 60 s'+SS, { ss:'G22' }), gx('G22','2×10–15 por lado · 60 s'+SS, { ss:'G24' })] });
@@ -169,23 +169,23 @@ const torsoB = e => ({ id:'torsoB', label:'Torso B', time:'≈55 min', items:[
   gx('G5','3×8–15 · 120 s'),
   e === 1 ? gx('G2','2×10–12 por lado · 90 s') : gx('G3','3×8–12 por lado · 90 s'),
   gx('G1', (e === 1 ? '2×10–12' : '3×10–12') + ' · 120 s · agarre supino'),
-  gx('G9','2×12–15 por lado · 60 s'), gx('G25','3×12–20 por lado · 60 s'),
+  gx('G29','2×12–15 · 60 s'), gx('G25','3×12–20 por lado · 60 s'),
   gx('G8','2×15–20 · 60 s'+SS, { ss:'G23' }), gx('G23','2×10–15 por lado · 60 s'+SS, { ss:'G8' })] });
 const piernasA = e => ({ id:'piernasA', label:'Piernas A', time:'≈50 min', items:[
   gx('G13','3×8–12 · 120 s'),
   e === 1 ? gx('G15','2×10–12 · 120 s · liviano') : gx('G15','3×8–12 · 120 s'),
-  gx('G17','2×10–15 · 75 s'), gx('G18','3×10–15 · 75 s'), gx('G19','3×12–20 por pierna · 60 s'),
+  gx('G17','2×10–15 · 75 s'), gx('G28','3×10–15 por pierna · 60 s'), gx('G19','3×12–20 por pierna · 60 s'),
   gx('G26','2×8–15 · 90 s')] });
 const piernasB = () => ({ id:'piernasB', label:'Piernas B', time:'≈50 min', items:[
-  gx('G14','3×8–12 por pierna · 90 s'), gx('G16','3×10–15 · 120 s'), gx('G17','3×10–15 · 75 s'), gx('G18','2×10–15 · 75 s'),
+  gx('G14','3×8–12 por pierna · 90 s'), gx('G16','3×10–15 · 120 s'), gx('G17','3×10–15 · 75 s'), gx('G28','2×10–15 por pierna · 60 s'),
   gx('G19','3×12–20 por pierna · 60 s'), gx('G27','2×8–15 · 90 s')] });
 /* los descansos de Torso C, Empuje y Tirón no están en §5: salen de la dosis de cada ficha */
 const torsoC = () => ({ id:'torsoC', label:'Torso C', time:'', items:[
-  gx('G25','3×12–20 por lado · 60 s'), gx('G6','3×8–12 · 90 s'), gx('G21','2×12–15 por lado · 60 s'), gx('G9','2×12–15 por lado · 60 s'),
+  gx('G25','3×12–20 por lado · 60 s'), gx('G6','3×8–12 · 90 s'), gx('G29','3×12–15 · 60 s'),
   gx('G8','2×15–20 · 60 s'), gx('G24','3×10–15 · 60 s'+SS, { ss:'G23' }), gx('G23','3×10–15 por lado · 60 s'+SS, { ss:'G24' }),
   gx('G11','2×10–15 por lado · 60 s')] });
 const empuje = () => ({ id:'empuje', label:'Empuje', time:'', items:[
-  gx('G4','3×8–12 · 120 s'), gx('G5','3×8–15 · 120 s'), gx('G6','3×8–12 · 90 s'), gx('G21','2×12–15 por lado · 60 s'),
+  gx('G4','3×8–12 · 120 s'), gx('G5','3×8–15 · 120 s'), gx('G6','3×8–12 · 90 s'), gx('G29','2×12–15 · 60 s'),
   gx('G25','3×12–20 por lado · 60 s'), gx('G24','3×10–15 · 60 s')] });
 const tiron = () => ({ id:'tiron', label:'Tirón', time:'', items:[
   gx('G1','3×8–12 · 120 s'), gx('G3','3×8–12 por lado · 90 s'), gx('G2','2×10–12 por lado · 90 s'), gx('G8','2×15–20 · 60 s'),
@@ -213,7 +213,7 @@ const EN_SESION = new Set(Object.values(GYM).flatMap(d => d.flatMap(s => s.items
    bw = peso corporal (solo reps), lastre = peso corporal con kettlebell opcional (G14) */
 const EQUIPO = { G1:'maq', G2:'maq', G3:'kb', G4:'mancu', G5:'bw', G6:'mancu', G7:'mancu', G8:'maq', G9:'maq', G10:'mancu',
   G11:'maq', G12:'mancu', G13:'kb', G14:'lastre', G15:'kb', G16:'kb', G17:'maq', G18:'maq', G19:'bw', G20:'bw',
-  G21:'maq', G22:'maq', G23:'mancu', G24:'maq', G25:'maq', G26:'bw', G27:'maq' };
+  G21:'maq', G22:'maq', G23:'mancu', G24:'maq', G25:'maq', G26:'bw', G27:'maq', G28:'maq', G29:'mancu' };
 const MANCU = [1,2,3,4,5,6,8,10], KB = [6,14,18];
 /* pasos del stepper de peso: el salto real de cada equipo */
 const PASOS = { mancu:[1,2,3,4,5,6,8,10,12,14,16,18,20], kb:[4,6,8,10,12,14,16,18,20,22,24,28,32], lastre:[0,4,6,8,10,12,14,16,18,20,24], bw:[0,2,4,6,8,10,12,14,16,18,20] };
@@ -1163,10 +1163,13 @@ function tick(){
   document.getElementById('tmArc').setAttribute('stroke-dasharray', `${C * (1 - T.elapsed / st.dur)} ${C}`);
   document.getElementById('tmLabel').textContent = st.label;
   document.getElementById('tmNum').textContent = left;
-  document.getElementById('tmSub').textContent = st.kind === 'rest' ? `Sigue la serie ${st.set} de ${T.sets} · derecho`
-    : st.sw ? `Serie ${st.set} de ${T.sets} · ahora el izquierdo`
-    : st.kind === 'prep' ? `${T.sets} series por brazo · arranca el derecho`
-    : `${st.side} · serie ${st.set} de ${T.sets}` + (st.rep ? ` · rep ${st.rep} de ${T.reps}` : '');
+  /* dos líneas cortas (brazo / serie) para que no se corten dentro del anillo */
+  const [l1, l2] = st.kind === 'rest' ? ['Sigue el derecho', `serie ${st.set} de ${T.sets}`]
+    : st.sw ? ['Ahora el izquierdo', `serie ${st.set} de ${T.sets}`]
+    : st.kind === 'prep' ? ['Arranca el derecho', `${T.sets} series por brazo`]
+    : [st.side, `serie ${st.set}/${T.sets}` + (st.rep ? ` · rep ${st.rep}/${T.reps}` : '')];
+  const sub = document.getElementById('tmSub');
+  if (sub.dataset.v !== l1 + l2){ sub.dataset.v = l1 + l2; sub.innerHTML = `<span>${esc(l1)}</span><span>${esc(l2)}</span>`; }
   const nx = T.steps[T.i + 1];
   document.getElementById('tmNext').textContent = nx ? (nx.kind === 'rest' ? `Después: descanso ${nx.dur} s` : st.kind !== 'work' ? `Después: ${nx.label}` : '') : 'Último tramo';
   [...document.getElementById('tmPills').children].forEach((p, k) => p.className = k + 1 < st.set ? 'done' : k + 1 === st.set ? 'cur' : '');

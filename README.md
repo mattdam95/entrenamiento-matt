@@ -11,7 +11,7 @@ index.html             página y estructura (pestañas Hoy · Comida · Programa
 css/app.css            estilos (tokens de color claro/oscuro arriba de todo)
 js/app.js              lógica: parseo de los planes, sesiones por fase y etapa, timer, registro, backup
 content/plan.md        el plan de antebrazo completo; fuente de verdad del contenido
-content/fuerza.md      el plan de fuerza del gimnasio (fichas G1–G27, etapas 1–4, sesiones)
+content/fuerza.md      el plan de fuerza del gimnasio (fichas G1–G29 (G9, G18 y G21 retiradas), etapas 1–4, sesiones)
 content/videos.json    videos de referencia (links de YouTube) por ficha, para validar desde la app
 manifest.webmanifest   para "Agregar a inicio" (pantalla completa)
 sw.js                  service worker: funciona sin conexión
@@ -62,7 +62,7 @@ Desde Hoy, el ▶ de cada ejercicio del gimnasio abre la pantalla de serie; cada
 ```
 
 - `w` es el peso en la unidad `u`: `"kg"`, `"placas"` (número de placa de la máquina, §2 de `fuerza.md`) o `"bw"` (peso corporal: `w` es el lastre opcional en kg, 0 si no hay). `r` son las repeticiones, o los segundos si la serie lleva `secs: true` (plancha lateral).
-- La unidad por defecto sale del equipo de cada ficha (`EQUIPO` en `js/app.js`): máquinas y poleas en placas (G1, G2, G8, G9, G11, G17, G18), mancuernas en kg (G4, G6, G7, G10, G12), kettlebells en kg (G3, G13, G15, G16) y peso corporal (G5, G19, G20; G14 con lastre de kettlebell). Si se cambia kg/placas en la pantalla de serie, queda en `units`.
+- La unidad por defecto sale del equipo de cada ficha (`EQUIPO` en `js/app.js`): máquinas y poleas en placas (G1, G2, G8, G11, G17, G22, G24, G25, G27, G28), mancuernas en kg (G4, G6, G7, G10, G12, G23, G29), kettlebells en kg (G3, G13, G15, G16) y peso corporal (G5, G19, G20; G14 con lastre de kettlebell). Si se cambia kg/placas en la pantalla de serie, queda en `units`.
 - El historial no se guarda aparte: se calcula recorriendo los `log:` (`allLogs`, `sesionesDe`). Las series por tiempo y por reps de un mismo código (G20: dead bug y plancha) se llevan por separado.
 - Al completar las series previstas, el ejercicio queda tildado en `log.gym`. Al terminar el último de la sesión, la app pregunta la **molestia máxima de antebrazo durante el gimnasio** (0–10) y la guarda en `gymPain`; también se puede cambiar desde la tarjeta del gimnasio en Hoy.
 - `bw` es el peso corporal del día (kg, con un decimal). La pestaña Comida muestra el promedio de los últimos 7 días y los promedios de 8 bloques de 7 días; si el promedio no subió 0,3 kg en 3 semanas, sugiere sumar un snack, y si subió más de 2 kg en 4 semanas, sacarlo (§3).

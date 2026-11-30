@@ -38,8 +38,8 @@ Tabla: equipo disponible (9 filas)
 | Equipo | Para qué lo usamos | Límite / detalle |
 |---|---|---|
 | **Jalón al pecho** (polea alta con barra larga y apoyo de rodillas) | Dorsales: el tirón vertical del plan. | Sólo polea alta, no tiene polea baja para remo. |
-| **Torre de polea regulable** (sube y baja) | Remo a una mano, aperturas, tríceps, face pull, Pallof. | Un solo cable: los ejercicios son de a un brazo. |
-| **Sillón de cuádriceps / femorales** | Extensión de rodilla y curl femoral sentado. | Ninguno. |
+| **Torre de polea** (arriba o abajo) | Remo a una mano, curl, tríceps, laterales, face pull, crunch, curl femoral. | Un solo cable y sin alturas intermedias: todo se hace con la polea arriba o abajo, de a un brazo o una pierna. No hay lugar para aperturas en polea. |
+| **Sillón de cuádriceps** | Extensión de rodilla. | No tiene curl femoral: el femoral va en la polea baja con tobillera (G28). |
 | **Banco plano** | Press de pecho, apoyo para remo, hip thrust, búlgaras. | **Fijo, no inclina.** El trabajo de pecho alto sale de las flexiones con pies elevados. |
 | **Mancuernas 1–10 kg** | Press, hombros, brazos, piernas. | Saltos de 1–2 kg; el máximo de 10 kg queda corto rápido para piernas y pecho (ver §3). |
 | **Kettlebells** (tuyas: 6, 14 y 18 kg; más las del gimnasio) | Sentadilla goblet, peso muerto rumano, hip thrust, remo, press. | Anotá los pesos de las del gimnasio la primera vez que vayas. |
@@ -74,7 +74,7 @@ La comida y el sueño, que pesan tanto como el entrenamiento, están en §8 y §
 
 ## 4 · Fichas de ejercicios
 
-Veintisiete ejercicios en dos grupos: torso (G1–G12 y G21–G25) y piernas y core (G13–G20, G26 y G27). Mismo formato que las fichas del plan de antebrazos.
+Veintiséis ejercicios en dos grupos: torso (G1–G8, G10–G12, G22–G25 y G29) y piernas y core (G13–G17, G19, G20 y G26–G28). Mismo formato que las fichas del plan de antebrazos.
 
 **Cómo están elegidos:** según lo que recomienda Bluegym Animation (§11) para cada músculo, adaptado a lo que hay en el gimnasio y al semáforo de antebrazo. Donde él prefiere la polea a la mancuerna (laterales, curl, tríceps sobre la cabeza), la versión con polea es la principal y la de mancuerna queda como alternativa: así no se pierde el historial de cargas que ya tengas.
 
@@ -150,13 +150,13 @@ Veintisiete ejercicios en dos grupos: torso (G1–G12 y G21–G25) y piernas y c
 - Cadera caída o en pico.
 - Codos abiertos a 90°.
 - Medio recorrido.
-- **Si molesta el antebrazo** — Sobre las mancuernas con agarre suave; si igual molesta, cambiá por una segunda serie de G4 o por G9.
+- **Si molesta el antebrazo** — Sobre las mancuernas con agarre suave; si igual molesta, cambiá por una segunda serie de G4 o por G29.
 
 #### G6 · Press de hombros con mancuernas, sentado
 
 *Seated dumbbell shoulder press* · 🟢 · ETAPA 3–4
 
-- **Trabaja** — Deltoides anterior y medio, tríceps. Con press plano, flexiones y cruces el deltoides anterior ya trabaja de sobra, así que en las Etapas 1–2 no hace falta (es lo que recomienda Bluegym). Vuelve en la Etapa 3, en el día de hombros y brazos.
+- **Trabaja** — Deltoides anterior y medio, tríceps. Con press plano, flexiones y aperturas el deltoides anterior ya trabaja de sobra, así que en las Etapas 1–2 no hace falta (es lo que recomienda Bluegym). Vuelve en la Etapa 3, en el día de hombros y brazos.
 - **Ejecución** — Sentado en el banco (sin respaldo: abdomen firme, espalda neutra). Mancuernas a la altura de los hombros con agarre semineutro, codos un poco adelante del torso. Empujá hasta casi estirar y bajá controlado hasta la altura de las orejas o un poco más abajo.
 - **Dosis** — `2–3×8–12 · 90 s`.
 - **Progresión** — Doble progresión con mancuernas.
@@ -184,22 +184,11 @@ Veintisiete ejercicios en dos grupos: torso (G1–G12 y G21–G25) y piernas y c
 *Cable face pull* · 🟢 · ETAPA 1–4
 
 - **Trabaja** — Deltoides posterior y espalda media (romboides, trapecio medio). Bluegym lo recomienda para cerrar el día de espalda.
-- **Ejecución** — Polea a la altura de la cara, soga. Hay dos variantes. **Para hipertrofia** (la del plan): tirá con los brazos casi rectos y el cable alineado con los hombros, abriendo las manos hacia los costados hasta formar una T. **Para salud del hombro**: polea un poco más baja, tirá hacia la frente separando las manos y girando los antebrazos hacia arriba (rotación externa). Para estabilizarte, un pie adelante o sentado en el banco.
+- **Ejecución** — Polea arriba, soga. Sentado en el banco frente a la torre (o arrodillado), así el cable llega desde arriba a la altura de la cara. Tirá con los brazos casi rectos, abriendo las manos hacia los costados hasta formar una T; si preferís la variante de salud del hombro, tirá hacia la frente separando las manos y girando los antebrazos hacia arriba (rotación externa).
 - **Dosis** — `2×15–20 · 60 s`.
 - **Progresión** — Reps, después placa.
 - **Errores** — Tirar con la espalda baja; peso de más que obliga a balancearse.
 - **Si molesta el antebrazo** — Manijas como gancho, o banda con la banda alrededor de la muñeca. Si igual molesta, sacalo: la ficha 11 del plan de antebrazos cubre la parte de salud del hombro.
-
-#### G9 · Apertura en polea, de a un brazo
-
-*Single-arm cable fly* · 🟢 · ETAPA 1–4
-
-- **Trabaja** — Pectoral entero con tensión en el estiramiento, sin cargar la muñeca. Bluegym lo pone entre los cuatro básicos del pecho porque es el que más estira el músculo; con la polea alta también reemplaza a los fondos para la parte baja.
-- **Ejecución** — Polea a la altura del pecho, de pie de costado a la torre, un pie adelante. Brazo abierto con el codo apenas flexionado; cerrá en arco hasta que la mano pase la línea media del pecho. Volvé lento, llevando el brazo un poco por detrás de la línea del hombro, hasta sentir el estiramiento máximo. **Variante para la parte baja del pecho:** polea alta, bajando la mano en diagonal hacia la cadera contraria.
-- **Dosis** — `2×12–15 por lado · 60 s`.
-- **Progresión** — Reps, después placa.
-- **Errores** — Doblar el codo y convertirlo en un press; girar el torso.
-- **Si molesta el antebrazo** — Manija como gancho, agarre suave; si sigue, sacalo.
 
 #### G10 · Curl de bíceps con mancuerna
 
@@ -236,19 +225,16 @@ Veintisiete ejercicios en dos grupos: torso (G1–G12 y G21–G25) y piernas y c
 - **Errores** — Abrir los codos; arquear la espalda.
 - **Si molesta el antebrazo** — Con la polea baja de espaldas a la torre, manija como gancho.
 
-#### G21 · Cruce en polea de abajo hacia arriba
+#### G29 · Aperturas con mancuernas en el banco plano
 
-*Low-to-high cable fly* · 🟢 · ETAPA 1–4
+*Dumbbell fly* · 🟢 · ETAPA 1–4
 
-- **Trabaja** — Pectoral superior (la parte que va a la clavícula), que trabaja cuando el brazo sube hacia adelante. Reemplaza al press inclinado, que es el primero de los cuatro básicos de pecho de Bluegym pero no se puede hacer con un banco fijo.
-- **Ejecución** — Polea en la posición más baja, manija tomada como gancho. De pie de costado a la torre, un pie adelante. Brazo abajo y apenas por detrás de la cadera, codo un poco flexionado y fijo. Subí la mano en diagonal hacia arriba y al centro hasta la altura del mentón, cruzando apenas la línea media. Bajá lento hasta sentir el estiramiento en la parte alta del pecho.
-- **Dosis** — `2–3×12–15 por lado · 60 s`.
-- **Progresión** — Reps, después placa.
-- **Errores** —
-- Doblar el codo y convertirlo en un press.
-- Subir el hombro hacia la oreja.
-- Girar el torso para mover más peso.
-- **Si molesta el antebrazo** — Agarre suave; si sigue, las flexiones con pies elevados (G5) cubren la misma zona.
+- **Trabaja** — Pectoral entero, con el énfasis en el estiramiento. Bluegym pone la apertura entre los cuatro básicos del pecho porque es el ejercicio que más lo estira. Sin doble polea ni lugar para hacerla a un brazo en la torre, queda la versión con mancuernas. La parte alta del pecho la cubren las flexiones con pies elevados (G5).
+- **Ejecución** — Acostado en el banco, pies en el piso, omóplatos juntos y abajo. Mancuernas arriba del pecho con las palmas enfrentadas (agarre neutro) y los codos apenas flexionados y fijos. Abrí en arco, lento (3 s), hasta sentir el estiramiento con los codos a la altura del banco. Cerrá apretando el pecho hasta que las mancuernas queden a un palmo una de otra, sin chocarlas.
+- **Dosis** — `2×12–15 · 60 s`.
+- **Progresión** — Reps, después peso. Si llegás a 10 kg y hacés 15 limpias, bajada en 4 s con pausa de 1 s abajo.
+- **Errores** — Doblar los codos y convertirlo en un press; bajar más de lo que el hombro tolera; dejar caer las mancuernas en la bajada.
+- **Si molesta el antebrazo** — Agarre suave y muñeca recta; si sigue, cambialo por una serie más de G4.
 
 #### G22 · Curl bayesiano en polea
 
@@ -283,7 +269,7 @@ Veintisiete ejercicios en dos grupos: torso (G1–G12 y G21–G25) y piernas y c
 *Overhead cable triceps extension* · 🟢 · ETAPA 1–4
 
 - **Trabaja** — Tríceps, sobre todo la cabeza larga, que es la que más volumen le da al brazo. Con el brazo arriba se estira al máximo y la polea mantiene la tensión en todo el recorrido. Con todo el press que ya hacés, Bluegym recomienda que tu ejercicio de tríceps sea este.
-- **Ejecución** — Polea a la altura de la cintura, soga. De espaldas a la torre, un paso adelante y el torso un poco inclinado. Codos arriba, cerca de la cabeza, formando una V; bajá la soga por detrás de la cabeza hasta sentir el estiramiento y extendé sin mover los codos. A una mano también sirve.
+- **Ejecución** — Polea abajo, soga. De espaldas a la torre, subí la soga por encima de la cabeza, un paso adelante y el torso un poco inclinado. Codos arriba, cerca de la cabeza, formando una V; bajá la soga por detrás de la cabeza hasta sentir el estiramiento y extendé sin mover los codos. A una mano también sirve.
 - **Dosis** — `2–3×10–15 · 60 s`.
 - **Progresión** — Reps, después placa.
 - **Errores** —
@@ -297,7 +283,7 @@ Veintisiete ejercicios en dos grupos: torso (G1–G12 y G21–G25) y piernas y c
 *Single-arm cable lateral raise* · 🟢 · ETAPA 1–4
 
 - **Trabaja** — Deltoides medio, el que da ancho de hombros. Bluegym lo pone en tier S: la polea mantiene la tensión también abajo, donde la mancuerna la pierde, y a una mano te concentrás mejor y cuidás el hombro.
-- **Ejecución** — Polea a la altura de la cadera, de costado a la torre: el cable pasa por delante del cuerpo y lo tomás con la mano del lado contrario. La otra mano apoyada en la torre, torso apenas inclinado hacia afuera. Empezá con el brazo cruzado por delante (estiramiento) y subí abriendo hasta la altura del hombro, guiando con el codo. Bajá en 2–3 s.
+- **Ejecución** — Polea abajo, de costado a la torre: el cable pasa por delante del cuerpo y lo tomás con la mano del lado contrario. La otra mano apoyada en la torre, torso apenas inclinado hacia afuera. Empezá con el brazo cruzado por delante (estiramiento) y subí abriendo hasta la altura del hombro, guiando con el codo. Bajá en 2–3 s.
 - **Dosis** — `3×12–20 por lado · 60 s`. Desde la Etapa 2, la última serie podés estirarla con medias repeticiones hasta no poder más.
 - **Progresión** — Reps, después placa. El deltoides tolera bien ir al fallo y entrenarse hasta 3 veces por semana.
 - **Errores** —
@@ -367,15 +353,16 @@ Veintisiete ejercicios en dos grupos: torso (G1–G12 y G21–G25) y piernas y c
 - **Progresión** — Reps, después placa.
 - **Errores** — Patear con impulso; levantar la cola del asiento.
 
-#### G18 · Curl femoral sentado
+#### G28 · Curl femoral de pie en polea baja
 
-*Seated leg curl* · 🟢 · ETAPA 1–4
+*Standing cable leg curl* · 🟢 · ETAPA 1–4
 
-- **Trabaja** — Isquiotibiales (complementa al rumano: uno trabaja desde la cadera y otro desde la rodilla).
-- **Ejecución** — Mismo aparato que G17, ajustado para curl: rodillo detrás del tobillo, traba de muslos firme. Llevá los talones hacia abajo y atrás, pausa, volvé lento.
-- **Dosis** — `2–3×10–15 · 75 s`.
+- **Trabaja** — Isquiotibiales desde la rodilla; complementa al rumano, que los trabaja desde la cadera. Bluegym pide un curl femoral además del rumano. Reemplaza al curl femoral sentado, que en tu gimnasio no hay.
+- **Ejecución** — Polea abajo, tobillera en el tobillo. De frente a la torre, a un paso, con las manos apoyadas en ella sin apretar. Torso apenas inclinado adelante, la rodilla de la pierna que trabaja quieta y un poco por detrás de la otra. Llevá el talón hacia el glúteo, pausa de 1 s y bajá en 2–3 s hasta estirar del todo.
+- **Dosis** — `2–3×10–15 por pierna · 60 s`.
 - **Progresión** — Reps, después placa.
-- **Errores** — Despegar la cadera del asiento; volver de golpe.
+- **Errores** — Mover el muslo hacia adelante y atrás; arquear la espalda baja para subir el peso; volver de golpe.
+- **Si no hay tobillera** — Conseguí una propia (con abrojo y argolla, son baratas). Mientras tanto, curl deslizante en el piso: boca arriba, talones sobre una toalla, cadera arriba, y traé los talones hacia el glúteo.
 
 #### G19 · Gemelos a una pierna en la espaldera
 
@@ -468,7 +455,7 @@ rehab Fase 3 · 4 días · torso/piernas
 rehab Fase 3–4 · 5 días · torso/piernas + brazos y hombros
 
 - **Semana:** igual que Etapa 2, más **Sáb torso C** (hombros y brazos, todo 🟢). La endurance de antebrazo pasa al miércoles.
-- **Torso C:** G25 `3×12–20` · G6 `3×8–12` · G21 `2×12–15` · G9 `2×12–15` · G8 `2×15–20` · superserie G24 + G23 `3×10–15` · G11 `2×10–15`.
+- **Torso C:** G25 `3×12–20` · G6 `3×8–12` · G29 `3×12–15` · G8 `2×15–20` · superserie G24 + G23 `3×10–15` · G11 `2×10–15`.
 
 **Pasás a Etapa 4 (6 días) cuando**
 
@@ -486,7 +473,7 @@ rehab Fase 3–4 · 5 días · torso/piernas + brazos y hombros
 rehab Fase 4 · empuje / tirón / piernas ×2
 
 - **Semana:** Lun empuje · Mar tirón + mantenimiento de antebrazo · Mié piernas · Jue empuje · Vie tirón + mantenimiento de antebrazo · Sáb piernas · Dom descanso. Los tirones siguen concentrados en 2 días con ≥72 h entre sí.
-- **Empuje:** G4 `3×8–12` · G5 `3×8–15` · G6 `3×8–12` · G21 `2×12–15` · G25 `3×12–20` · G24 `3×10–15`.
+- **Empuje:** G4 `3×8–12` · G5 `3×8–15` · G6 `3×8–12` · G29 `2×12–15` · G25 `3×12–20` · G24 `3×10–15`.
 - **Tirón:** G1 `3×8–12` · G3 `3×8–12` · G2 `2×10–12` · G8 `2×15–20` · G22 `3×10–15` · G23 `2×10–15` · ficha 10 del plan (carry o colgarse). Si en Fase 4 el codo está bien, podés sumar curl martillo `2×10–15`.
 - **Piernas:** las sesiones A y B alternadas.
 - **Straps:** en Fase 4 podés empezar a soltarlos en la primera serie de cada tirón, manteniéndolos en las siguientes.
@@ -503,7 +490,7 @@ lunes · ≈55 min
 
 - G4 Press de pecho con mancuernas `3×8–12 · 120 s`
 - G1 Jalón al pecho `3×8–12 · 120 s`
-- G21 Cruce en polea de abajo hacia arriba `2×12–15 por lado · 60 s`
+- G29 Aperturas con mancuernas `2×12–15 · 60 s`
 - G2 Remo a una mano en polea baja `3×10–12 por lado · 90 s`
 - G25 Elevación lateral en polea `3×12–20 por lado · 60 s`
 - Superserie G24 Tríceps sobre la cabeza en polea + G22 Curl bayesiano `2×10–15 · 60 s` (los dos con la polea baja, de espaldas a la torre)
@@ -515,7 +502,7 @@ jueves (Etapa 1: viernes) · ≈55 min
 - G5 Flexiones con pies elevados `3×8–15 · 120 s`
 - G3 Remo con kettlebell `3×8–12 por lado · 90 s` (Etapa 1: G2)
 - G1 Jalón al pecho, agarre supino `3×10–12 · 120 s`
-- G9 Apertura en polea `2×12–15 por lado · 60 s`
+- G29 Aperturas con mancuernas `2×12–15 · 60 s`
 - G25 Elevación lateral en polea `3×12–20 por lado · 60 s`
 - Superserie G8 Face pull `2×15–20` + G23 Curl concentrado `2×10–15 por lado` · 60 s
 
@@ -526,7 +513,7 @@ martes · ≈50 min
 - G13 Sentadilla goblet `3×8–12 · 120 s`
 - G15 Peso muerto rumano `3×8–12 · 120 s`
 - G17 Extensión de cuádriceps `2×10–15 · 75 s`
-- G18 Curl femoral `3×10–15 · 75 s`
+- G28 Curl femoral en polea `3×10–15 por pierna · 60 s`
 - G19 Gemelos `3×12–20 por pierna · 60 s`
 - G26 Elevación de piernas en el banco `2×8–15 · 90 s`
 
@@ -537,7 +524,7 @@ viernes (Etapa 1: jueves) · ≈50 min
 - G14 Sentadilla búlgara `3×8–12 por pierna · 90 s`
 - G16 Hip thrust `3×10–15 · 120 s`
 - G17 Extensión de cuádriceps `3×10–15 · 75 s`
-- G18 Curl femoral `2×10–15 · 75 s`
+- G28 Curl femoral en polea `2×10–15 por pierna · 60 s`
 - G19 Gemelos `3×12–20 por pierna · 60 s`
 - G27 Crunch en polea alta `2×8–15 · 90 s`
 
